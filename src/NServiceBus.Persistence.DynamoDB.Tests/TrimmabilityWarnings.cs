@@ -62,6 +62,7 @@ public partial class TrimmabilityWarnings
         startInfo.ArgumentList.Add("-p:TreatWarningsAsErrors=false");
         startInfo.ArgumentList.Add("-p:IsPackable=false");
         startInfo.ArgumentList.Add("--no-incremental");
+        startInfo.ArgumentList.Add("--no-dependencies");
 
         using var process = Process.Start(startInfo)!;
 
